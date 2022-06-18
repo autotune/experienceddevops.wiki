@@ -10,4 +10,4 @@ Allows you to manage infrastructure via state file. This state file can be confi
 
 # ArgoCD
 
-Allows you to manage Kubernetes deployments via a user friendly GUI, or/and Kubernetes argoproj.io/v1alpha1 Application objects through YAML. The end result is an incredibly nice diagram detailing whether the deployment is successful (green) or not (red) or out of sync with the GitHub repo (yellow).  
+Allows you to manage Kubernetes deployments via a user friendly GUI, or/and Kubernetes argoproj.io/v1alpha1 Application objects through YAML. The end result is an incredibly nice diagram detailing whether the deployment is successful (green) or not (red) or out of sync with the GitHub repo (yellow). Deployment patterns include apps, [App of Apps](https://opensource.com/article/21/7/automating-argo-cd) and [ApplicationSet](https://argocd-applicationset.readthedocs.io/en/stable/), which is a CRD that includes benefits like "the ability to use a single Kubernetes manifest to target multiple Kubernetes clusters with Argo CD," among many other benefits listed in the docs page. 
