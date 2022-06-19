@@ -13,7 +13,7 @@ Primarily based on "push" model of CICD, however, [ansible-pull](https://docs.an
 The most common components of a Dockerfile are the following: 
 
 * FROM
-* ARG
+* RUN
 * EXPOSE
 * ENTRYPOINT 
 * CMD
