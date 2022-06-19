@@ -12,11 +12,11 @@ Primarily based on "push" model of CICD, however, [ansible-pull](https://docs.an
 
 The most common components of a Dockerfile are the following: 
 
-FROM
-ARG
-EXPOSE
-ENTRYPOINT 
-CMD
+* FROM
+* ARG
+* EXPOSE
+* ENTRYPOINT 
+* CMD
 
 An example of a Dockerfile I've used for a personal project can be found [here in the official ExperiencedDevops mono repo.](https://github.com/autotune/experienceddevops/blob/main/digitalocean/terraform/pritunl-k8s-tf-do/pritunl/Dockerfile)  
 
